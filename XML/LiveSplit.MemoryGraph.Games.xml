@@ -750,6 +750,15 @@
 		<type>FloatVec3</type>
 		<maximumValue>1000</maximumValue>
 	</game>
+	<game name="Wolfenstein (2009)">
+		<process>Wolf2</process>
+		<module>Gamex86.dll</module>
+		<base>61F580</base>
+		<offsets>1804</offsets>
+		<type>FloatVec2</type>
+		<maximumValue>400</maximumValue>
+		<decimals>1</decimals>
+	</game>
 	<game name="Wrack">
 		<process>Wrack_steam</process>
 		<base>1A001C</base>
